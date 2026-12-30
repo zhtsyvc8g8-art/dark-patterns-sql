@@ -12,9 +12,11 @@ About one in nine shops (11.1% of 11,266) uses at least one trick. The most comm
 
 At checkout, 23 of the 24 countdown timers were deceptive. On product pages it was one in three.
 
+![Tricks are deceptive more often closer to payment](places.png)
+
 Bigger shops use tricks more often (18.9%) than small ones (10.3%). Food and clothing shops use them about twice as often as shops with electronics.
 
-![Tricks are deceptive more often closer to payment](places.png)
+![Food and clothing shops use tricks twice as often as electronics](categories.png)
 
 ## Files
 
